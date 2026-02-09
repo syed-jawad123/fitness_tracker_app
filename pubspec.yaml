@@ -1,0 +1,37 @@
+name: fitness_tracker_app
+description: A complete Fitness Tracker App with HD UI and charts
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core packages
+  cupertino_icons: ^1.0.5
+  google_fonts: ^8.0.1
+  percent_indicator: ^4.2.5
+  fl_chart: ^1.1.1
+  path_provider: ^2.1.5   # <-- compatible version for Flutter 3.13+
+
+  # Optional / Future extensions
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/splash.png
+    - assets/images/login_bg.png
+    - assets/images/dashboard_bg.png
+    - assets/images/running.png
+    - assets/images/cycling.png
+    - assets/images/workout.png
+    - assets/images/nutrition.png
+    - assets/images/profile.png
